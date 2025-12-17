@@ -1,0 +1,21 @@
+body{
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(192, 210, 232);
+}
+h1{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+h2,h3,h4,h5,h6{
+    color: black;
+    font-family: 'Courier New', Courier, monospace;
+}
+#span-font{
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+  font-size: 35px;
+}
+hr{
+    border-top: 2px solid black;
+}
